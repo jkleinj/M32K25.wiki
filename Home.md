@@ -9,4 +9,4 @@ To visualise the fragments with a molecular viewer like VMD,
 choose 'trace' as rendering option, which connects the C^{alpha} atoms with virtual bonds.
 
 For an animated version of the fragments see my home page:
-http://mathbio.crick.ac.uk/wiki/Jens_Kleinjung
+[Jens_Kleinjung](http://mathbio.crick.ac.uk/wiki/Jens_Kleinjung).
