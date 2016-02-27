@@ -10,3 +10,5 @@ choose 'trace' as rendering option, which connects the C^{alpha} atoms with virt
 
 For an animated version of the fragments see my home page:
 [Jens_Kleinjung](http://mathbio.crick.ac.uk/wiki/Jens_Kleinjung).
+
+Release v1.0 : [DOI 10.5281/zenodo.46667](http://dx.doi.org/10.5281/zenodo.46667)
